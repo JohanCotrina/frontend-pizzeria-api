@@ -1,0 +1,5 @@
+export const ROLES = {
+    ADMINISTRADOR: "ADMINISTRADOR",
+    CAJERO: "CAJERO",
+    COCINA: "COCINA"
+};
